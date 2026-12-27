@@ -31,7 +31,7 @@ header{
     padding: 0px 29px;
 }
 
-header .fa{
+header .fa-brands{
     display: none;
 }
 
@@ -73,7 +73,7 @@ header .fa{
 
 /* Hero Section */
 .hero{
-    background-image: url(../img/gradurating_img.avif);
+    background-image: url(./img/gradurating_img.avif);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -476,9 +476,8 @@ header .fa{
     font-weight: 200;
 }
 
-.icons .fa{
+.icons .fa-brands{
     color: #4facfe;
-    background: #000;
     margin: 0 13px;
     padding: 18px 0;
     cursor: pointer;
@@ -487,7 +486,7 @@ header .fa{
 /* About Page */
 
 .Abouthero{
-    background-image: url(../img/leon-wu-LLfRMRT-9AY-unsplash.jpg);
+    background-image: url(./img/leon-wu-LLfRMRT-9AY-unsplash.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -569,7 +568,7 @@ header .fa{
 /* Course page */
 
 .Coursehero{
-    background-image: url(../img/leon-wu-LLfRMRT-9AY-unsplash.jpg);
+    background-image: url(./img/leon-wu-LLfRMRT-9AY-unsplash.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -607,7 +606,7 @@ header .fa{
 /* Blog page */
 
 .bloghero{
-    background-image: url(../img/leon-wu-LLfRMRT-9AY-unsplash.jpg);
+    background-image: url(./img/leon-wu-LLfRMRT-9AY-unsplash.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -753,7 +752,7 @@ header .fa{
     margin-bottom: 40px;
 }
 
-.contact-col div .fa{
+.contact-col div .fa-brands{
     color: #4facfe;
     font-size: 20px;
     margin-right: 20px;
@@ -818,7 +817,7 @@ border-bottom: 5px solid #fff;
 background: #f44336;
 color: #fff;
     }
-    header .fa{
+    header .fa-brands{
         display: block;
         color: white;
         margin: 10px;
